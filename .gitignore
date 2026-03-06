@@ -1,0 +1,30 @@
+# API Keys & Credentials
+.env
+*.env
+config_secret.R
+
+# Rohdaten (zu groß für GitHub)
+data_raw/
+data_clean/
+*.Rda
+*.rds
+
+# Batch-Output (zu groß)
+output/batches_run/
+output/batches/
+
+# Nur Plots behalten
+!output/plots/
+
+# Excel/Word Outputs
+output/*.xlsx
+output/*.docx
+
+# R spezifisch
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# macOS
+.DS_Store
